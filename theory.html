@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Теория - EOR AI Education</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1 class="display-4"><i class="fas fa-book-reader me-3"></i>База Знаний</h1>
+        <p class="lead mb-0">Полное руководство по созданию AI-контента</p>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>
+                            Главная</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="theory.html"><i class="fas fa-book me-1"></i>
+                            Теория</a></li>
+                    <li class="nav-item"><a class="nav-link" href="practice.html"><i
+                                class="fas fa-laptop-code me-1"></i> Практика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="test.html"><i class="fas fa-check-circle me-1"></i>
+                            Проверка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="analytics.html"><i class="fas fa-chart-pie me-1"></i>
+                            Аналитика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="report.html"><i class="fas fa-file-alt me-1"></i>
+                            Отчёт</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="theory">
+        <div class="row">
+            <div class="col-lg-3 d-none d-lg-block">
+                <!-- Sidebar Navigation -->
+                <div class="list-group sticky-top" style="top: 100px;">
+                    <a href="#module1" class="list-group-item list-group-item-action">1. Введение и Тренды</a>
+                    <a href="#module2" class="list-group-item list-group-item-action">2. Мастерство Текста</a>
+                    <a href="#module3" class="list-group-item list-group-item-action">3. Визуальная Магия</a>
+                    <a href="#module4" class="list-group-item list-group-item-action">4. Видео и Аватары</a>
+                    <a href="#module5" class="list-group-item list-group-item-action">5. Этика и Право</a>
+                </div>
+            </div>
+
+            <div class="col-lg-9">
+                <div class="accordion" id="theoryAccordion">
+
+                    <!-- Module 1 -->
+                    <div class="accordion-item" id="module1">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne">
+                                <span class="badge bg-primary me-3">Модуль 1</span> Особенности образовательного
+                                контента в эпоху TikTok
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#theoryAccordion">
+                            <div class="accordion-body">
+                                <h5>1.1. Клиповое мышление и "Правило 3 секунд"</h5>
+                                <p>Современный ученик потребляет контент с огромной скоростью. Если вы не захватите
+                                    внимание за первые 3 секунды (хук), ваше видео свайпнут. Образование должно
+                                    адаптироваться под <strong>Micro-learning</strong> (микрообучение).</p>
+
+                                <div class="alert alert-info">
+                                    <i class="fas fa-lightbulb me-2"></i> <strong>Факт:</strong> Средняя концентрация
+                                    внимания зумера — 8 секунд. Золотая рыбка удерживает внимание 9 секунд.
+                                </div>
+
+                                <h5>1.2. Формула идеального микро-урока</h5>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">🎯 <strong>Hook (Крючок):</strong> Парадокс, вопрос или
+                                        смелое заявление. <em>"Вы учили историю неправильно!"</em></li>
+                                    <li class="list-group-item">📚 <strong>Value (Ценность):</strong> 1 конкретный
+                                        инсайт или навык. Не пытайтесь объяснить всю биологию, объясните только
+                                        митохондрию.</li>
+                                    <li class="list-group-item">🚀 <strong>Action (Действие):</strong> Сохрани,
+                                        попробуй, напиши в комменты.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 2 -->
+                    <div class="accordion-item" id="module2">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo">
+                                <span class="badge bg-success me-3">Модуль 2</span> Текстовые нейросети и Prompt
+                                Engineering
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#theoryAccordion">
+                            <div class="accordion-body">
+                                <h5>2.1. Промпт-инжиниринг: как говорить с ИИ</h5>
+                                <p>Качество ответа зависит от качества запроса. Используйте фреймворк
+                                    <strong>CREATE</strong>:</p>
+                                <ul>
+                                    <li><strong>C (Character):</strong> "Ты — опытный методист..."</li>
+                                    <li><strong>R (Request):</strong> "Напиши сценарий для Reels..."</li>
+                                    <li><strong>E (Examples):</strong> "В стиле Ted-Ed, с юмором..."</li>
+                                    <li><strong>A (Adjustments):</strong> "Сделай короче, убеди сложную терминологию..."
+                                    </li>
+                                    <li><strong>T (Type):</strong> "Выдай в виде таблицы..."</li>
+                                    <li><strong>E (Extras):</strong> "Добавь идеи для визуалов."</li>
+                                </ul>
+
+                                <h5>2.2. Инструменты</h5>
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <div class="card p-2 h-100">
+                                            <h6>ChatGPT (OpenAI)</h6>
+                                            <small class="text-muted">Универсальный помощник. Лучший для логики и
+                                                сценариев.</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card p-2 h-100">
+                                            <h6>Claude (Anthropic)</h6>
+                                            <small class="text-muted">Отлично пишет длинные тексты и понимает контекст,
+                                                более "человечный" стиль.</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="card p-2 h-100">
+                                            <h6>Perplexity</h6>
+                                            <small class="text-muted">ИИ-поисковик. Идеален для факт-чекинга и поиска
+                                                источников.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 3 -->
+                    <div class="accordion-item" id="module3">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree">
+                                <span class="badge bg-danger me-3">Модуль 3</span> Визуализация знаний (Text-to-Image)
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#theoryAccordion">
+                            <div class="accordion-body">
+                                <h5>3.1. Зачем учителю генерация картинок?</h5>
+                                <p>Забудьте про скучные стоковые фото "белых человечков". Создавайте уникальные
+                                    метафоры: "Кот Шредингера в киберпанк стиле", "ДНК в виде лестницы в небо". Это
+                                    цепляет.</p>
+
+                                <h5>3.2. Секреты Midjourney и DALL-E</h5>
+                                <p>Чтобы получить шедевр, укажите:</p>
+                                <ol>
+                                    <li><strong>Объект:</strong> учитель робот</li>
+                                    <li><strong>Стиль:</strong> Pixar 3D style, minimal flat design</li>
+                                    <li><strong>Освещение:</strong> cinematic lighting, soft light</li>
+                                    <li><strong>Цвета:</strong> pastel palette, neon blue</li>
+                                </ol>
+                                <p class="text-muted small"><em>Пример промпта: "A cute robot teacher writing on a
+                                        blackboard, 3d render, pixar style, bright colors, high resolution --ar
+                                        9:16"</em></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 4 -->
+                    <div class="accordion-item" id="module4">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFour">
+                                <span class="badge bg-warning text-dark me-3">Модуль 4</span> Видео продакшн с ИИ
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#theoryAccordion">
+                            <div class="accordion-body">
+                                <h5>4.1. Цифровые аватары</h5>
+                                <p>Стесняетесь камеры? Используйте <strong>HeyGen</strong> или
+                                    <strong>Synthesia</strong>. Вы загружаете фото, пишете текст, и аватар его
+                                    озвучивает с идеальной мимикой. Это экономит часы съемок.</p>
+
+                                <h5>4.2. Авто-монтаж</h5>
+                                <p>Инструменты вроде <strong>OpusClip</strong> или <strong>CapCut Magic</strong> умеют
+                                    сами нарезать длинное видео на короткие Shorts, добавлять субтитры и удалять паузы.
+                                </p>
+
+                                <h6>Чек-лист идеального Reels:</h6>
+                                <ul>
+                                    <li>✅ Динамичные субтитры (меняют цвет, прыгают)</li>
+                                    <li>✅ Смена кадра каждые 2-3 секунды</li>
+                                    <li>✅ Приятная фоновая музыка (без авторских прав)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Module 5 -->
+                    <div class="accordion-item" id="module5">
+                        <h2 class="accordion-header" id="headingFive">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFive">
+                                <span class="badge bg-dark me-3">Модуль 5</span> Этика, Право и Будущее
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#theoryAccordion">
+                            <div class="accordion-body">
+                                <h5>5.1. Риски использования ИИ</h5>
+                                <ul>
+                                    <li><strong>Галлюцинации:</strong> ИИ может выдумать факты. Всегда проверяйте даты и
+                                        имена!</li>
+                                    <li><strong>Deepfakes:</strong> Нельзя использовать образы реальных людей без их
+                                        согласия.</li>
+                                    <li><strong>Bias (Предвзятость):</strong> ИИ обучался на интернете, он может
+                                        транслировать стереотипы.</li>
+                                </ul>
+
+                                <h5>5.2. Авторское право</h5>
+                                <p>На данный момент (2025 год) контент, созданный полностью ИИ, часто не охраняется
+                                    авторским правом, так как у него нет "автора-человека". Но если вы значительно
+                                    обработали результат — это уже ваше творчество.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-muted">© 2025 EOR AI Content</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

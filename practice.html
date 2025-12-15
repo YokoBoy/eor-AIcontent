@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика - EOR AI</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1 class="display-4"><i class="fas fa-gamepad me-3"></i>Интерактивный практикум</h1>
+        <p class="lead mb-0">Примените знания в действии</p>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>
+                            Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="theory.html"><i class="fas fa-book me-1"></i>
+                            Теория</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="practice.html"><i
+                                class="fas fa-laptop-code me-1"></i> Практика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="test.html"><i class="fas fa-check-circle me-1"></i>
+                            Проверка</a></li>
+                    <li class="nav-item"><a class="nav-link" href="analytics.html"><i class="fas fa-chart-pie me-1"></i>
+                            Аналитика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="report.html"><i class="fas fa-file-alt me-1"></i>
+                            Отчёт</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="practice">
+        <ul class="nav nav-pills justify-content-center mb-4" id="practiceTabs" role="tablist">
+            <li class="nav-item"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#matching"><i
+                        class="fas fa-random me-2"></i>Соотнеси</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#text-transform"><i
+                        class="fas fa-pen-fancy me-2"></i>Тексты</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#fill-blank"><i
+                        class="fas fa-puzzle-piece me-2"></i>Пропуски</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#quiz"><i
+                        class="fas fa-question-circle me-2"></i>Квиз</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#prompt-sim"><i
+                        class="fas fa-comment-dots me-2"></i>Промпты</button></li>
+        </ul>
+
+        <div class="tab-content">
+            <!-- Game 1 -->
+            <div class="tab-pane fade show active" id="matching">
+                <h3 class="mb-4 text-center">Где чей инструмент?</h3>
+                <p class="text-center text-muted mb-4">Перетащите карточки инструментов в правильные зоны.</p>
+
+                <div id="matching-game" class="row">
+                    <div class="col-md-5 mb-3">
+                        <div id="tools-container" class="bg-light p-3 rounded h-100 shadow-sm border">
+                            <!-- JS inits this -->
+                        </div>
+                    </div>
+                    <div class="col-md-2 d-flex align-items-center justify-content-center">
+                        <i class="fas fa-arrow-right fa-2x text-muted d-none d-md-block"></i>
+                        <i class="fas fa-arrow-down fa-2x text-muted d-block d-md-none my-3"></i>
+                    </div>
+                    <div class="col-md-5">
+                        <div class="bg-light p-3 rounded h-100 shadow-sm border">
+                            <h4>Функции (бросай сюда)</h4>
+                            <div class="droppable mb-2" data-target="B" data-label="Генерация текста">Генерация текста
+                            </div>
+                            <div class="droppable mb-2" data-target="C" data-label="Генерация изображений">Генерация
+                                изображений</div>
+                            <div class="droppable mb-2" data-target="A" data-label="Создание видео">Создание видео</div>
+                            <div class="droppable mb-2" data-target="D" data-label="Презентации и дизайн">Презентации и
+                                дизайн</div>
+                            <div class="droppable mb-2" data-target="E" data-label="Проверка текста">Проверка текста
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <button class="btn btn-success me-2" onclick="checkMatching()">Проверить <i
+                            class="fas fa-check"></i></button>
+                    <button class="btn btn-secondary" onclick="resetMatching()">Сброс <i
+                            class="fas fa-redo"></i></button>
+                    <p id="matching-result"></p>
+                </div>
+            </div>
+
+            <!-- Game 2 -->
+            <div class="tab-pane fade" id="text-transform">
+                <h3 class="mb-3">Магия сокращений</h3>
+                <p>Превратите скучный текст в пост для Instagram (~150 символов + эмодзи).</p>
+                <div class="card p-3 mb-3 bg-light border-0">
+                    <em>«Искусственный интеллект помогает упростить образовательный процесс и ускорить создание учебных
+                        материалов для студентов.»</em>
+                </div>
+                <textarea id="practical-input" class="form-control mb-2" rows="3"
+                    placeholder="Пишите здесь..."></textarea>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span id="char-count" class="badge bg-secondary">0/150</span>
+                    <button class="btn btn-sm btn-outline-warning" onclick="addEmojis()">✨ Добавить эмодзи</button>
+                </div>
+                <button class="btn btn-success" onclick="checkTextTransform()">Готово</button>
+                <button class="btn btn-link text-muted" onclick="showExample()">Показать пример</button>
+                <p id="practical-example" class="alert alert-success mt-2" style="display:none;">Пример: «ИИ ускоряет
+                    обучение! 🚀 Создавай уроки за секунды. #AI #Education»</p>
+                <p id="text-result"></p>
+            </div>
+
+            <!-- Game 3 -->
+            <div class="tab-pane fade" id="fill-blank">
+                <h3 class="mb-3">Собери структуру</h3>
+                <p>Впишите пропущенные ключевые слова структуры урока.</p>
+                <ul id="fill-list" class="list-group list-group-flush mb-3"></ul>
+                <button class="btn btn-success" onclick="checkFillIn()">Проверить</button>
+                <button class="btn btn-outline-secondary" onclick="resetFillIn()">Заново</button>
+                <p id="fill-result"></p>
+            </div>
+
+            <!-- Game 4 -->
+            <div class="tab-pane fade" id="quiz">
+                <h3 class="mb-3">Блиц-Квиз</h3>
+                <div id="quiz-questions"></div>
+                <button class="btn btn-success mt-3" onclick="calculateQuizScore()">Узнать результат</button>
+                <p id="quiz-result"></p>
+            </div>
+
+            <!-- Game 5 -->
+            <div class="tab-pane fade" id="prompt-sim">
+                <h3 class="mb-3">Симулятор Промптинга</h3>
+                <p>Напишите запрос (промпт) к ИИ, чтобы создать контент-план.</p>
+                <div class="input-group mb-3">
+                    <span class="input-group-text bg-dark text-white">PROMPT ></span>
+                    <input type="text" id="prompt-input" class="form-control"
+                        placeholder="Например: Создай контент-план для учителя физики...">
+                    <button class="btn btn-primary" onclick="simulatePrompt()">Отправить</button>
+                </div>
+                <div id="prompt-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-muted">© 2025 EOR AI Content</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>

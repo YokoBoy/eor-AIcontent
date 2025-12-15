@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналитика - EOR AI</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1 class="display-4"><i class="fas fa-chart-line me-3"></i>Аналитика</h1>
+        <p class="lead mb-0">Отслеживание прогресса обучения</p>
+    </header>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home me-1"></i>
+                            Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="theory.html"><i class="fas fa-book me-1"></i>
+                            Теория</a></li>
+                    <li class="nav-item"><a class="nav-link" href="practice.html"><i
+                                class="fas fa-laptop-code me-1"></i> Практика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="test.html"><i class="fas fa-check-circle me-1"></i>
+                            Проверка</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="analytics.html"><i
+                                class="fas fa-chart-pie me-1"></i> Аналитика</a></li>
+                    <li class="nav-item"><a class="nav-link" href="report.html"><i class="fas fa-file-alt me-1"></i>
+                            Отчёт</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <section id="analytics">
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h4 class="card-title text-center mb-4">Статус прохождения курса</h4>
+                        <div style="height: 300px; position: relative;">
+                            <canvas id="analytics-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                        <h4 class="card-title text-center mb-4">Ключевые метрики</h4>
+                        <table class="table table-hover">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Показатель</th>
+                                    <th>Значение</th>
+                                    <th>Динамика</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Уровень вовлеченности</td>
+                                    <td><strong>High (85%)</strong></td>
+                                    <td><span class="text-success"><i class="fas fa-arrow-up"></i> +5%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Средний балл теста</td>
+                                    <td><strong>12.5 / 15</strong></td>
+                                    <td><span class="text-success"><i class="fas fa-arrow-up"></i> +0.5</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Завершение практики</td>
+                                    <td><strong>73%</strong></td>
+                                    <td><span class="text-muted"><i class="fas fa-minus"></i> 0%</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Время на сайте</td>
+                                    <td><strong>14 мин</strong></td>
+                                    <td><span class="text-success"><i class="fas fa-arrow-up"></i> +2 мин</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="alert alert-success mt-3">
+                            <i class="fas fa-lightbulb me-2"></i> <strong>Вывод:</strong> Пользователи активно
+                            взаимодействуют с контентом, особенно с разделом практики.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 text-muted">© 2025 EOR AI Content</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
